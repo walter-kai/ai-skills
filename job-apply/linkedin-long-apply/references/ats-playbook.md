@@ -12,7 +12,7 @@ Proven helpers in `linkedin_applications\scripts\`. They speak CDP to the jobs C
 ## Login
 
 1. Load the posting first and look for an existing session: a name, avatar, or "My applications" link means already signed in. Done when the page shows an authenticated state.
-2. Otherwise click "Sign in with Google", "Continue with Google", or "Apply with LinkedIn" when offered. The managed Chrome profile already holds you@example.com; accept the account chooser entry for that address and never type a different one.
+2. Otherwise click "Sign in with Google", "Continue with Google", or "Apply with LinkedIn" when offered. The managed Chrome profile already holds the answer-bank email; accept the account chooser entry for that address and never type a different one.
 3. A password form is a stop, not a puzzle. Do not create an account, do not reset a password, do not retype a saved credential. Save the job as To Apply with `NEEDS LOGIN: <vendor or site>` and move on.
 4. A one-time code, phone verification, 2FA prompt, or CAPTCHA is also a stop. Walt completes those personally; park the job with the reason and the link.
 
@@ -25,7 +25,7 @@ Workday always wants an account: follow `references/workday.md` (create it, then
 
 ```js
 () => {
-  const A = { 'first name': 'Walt', 'last name': 'Yao', email: 'you@example.com', phone: '+1 604 000 0000', city: 'Vancouver', country: 'Canada', 'linkedin profile': 'https://www.linkedin.com/in/waltyao' };
+  const A = { 'first name': 'Walt', 'last name': 'Yao', email: '<answer-bank email>', phone: '<answer-bank phone>', city: 'Vancouver', country: 'Canada', 'linkedin profile': 'https://www.linkedin.com/in/waltyao' };
   const norm = s => (s || '').replace(/\s+/g, ' ').replace(/[*:]/g, '').trim().toLowerCase();
   const put = (el, v) => { const P = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
     Object.getOwnPropertyDescriptor(P, 'value').set.call(el, v);
@@ -148,7 +148,7 @@ The managed `openclaw` Chrome profile has Edge/Chrome address autofill saved for
 Signal: "Responses managed off LinkedIn", Apply href through `linkedin/safety/go` to `jobs.<company>.com/.../job/<jobSeqNo>`, and an apply URL carrying `jobSeqNo` plus `step=N&stepname=...`.
 
 1. Click Apply Now (`a[data-ph-at-id="apply-link"]`, two matches: use `>> nth=0`). Five steps follow: My Information, My Experience, Application Questions, Voluntary Disclosures, Review.
-2. Upload the family resume first (first `input[type=file]`) and accept the alert. The parse fills country, first name, city, email, phone country code and applicant source, but it also truncates the surname ("Basc" for Yao) and leaves region, postal code and phone empty or invalid. Fix last name, region (`CAN-BC`), postal code, and phone as `<your-phone>`; plain digits fail "Invalid phone number format".
+2. Upload the family resume first (first `input[type=file]`) and accept the alert. The parse fills country, first name, city, email, phone country code and applicant source, but it also truncates the surname ("Basc" for Yao) and leaves region, postal code and phone empty or invalid. Fix last name, region (`CAN-BC`), postal code, and phone as `the answer-bank phone (digits only)`; plain digits fail "Invalid phone number format".
 3. Advance only with `#next`. Clicking a step in the left rail does not navigate, and `Next` must be re-clicked to move on after an edit.
 4. My Experience parses three entries and caps the list at five. `#array-button-add-experienceData` (or the "+ Add experience" button) adds a block; JS click is fine. Fill title, company, location, description with the setter, set both dates through the calendar, and tick `...fromTo.currentlyWorkHere` for the current role.
 5. Education has no date fields: school text, degree select ("Bachelors Degree or Equivalent", "MBA or Equivalent"), field of study select ("Computer Engineering", "Business Administration/Management").

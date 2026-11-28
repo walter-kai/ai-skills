@@ -1,4 +1,4 @@
-# Training log - LinkedIn long apply
+﻿# Training log - LinkedIn long apply
 
 Notes for the next agent. This file is context, not procedure: `SKILL.md` is normative, and where they disagree the skill wins.
 

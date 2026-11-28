@@ -5,9 +5,9 @@ Read this whenever the employer form is on a `*.myworkdayjobs.com` (or `wd*.mywo
 ## 1. Account
 
 1. From the job page click Apply, then **Autofill with Resume** (`[data-automation-id=autofillWithResume]`). Workday shows the account screen.
-2. Sign-in page (Walt, 2026-11-28): try Google first — "Sign in with Google" / "Continue with Google" with you@example.com. If Google is not offered, create an account (step 3) rather than hunting for one.
-3. Otherwise create the account: Email `you@example.com`, and make up a password (16+ chars with upper, lower, digit and symbol, e.g. generated per tenant). Type it into both `password` and `verifyPassword`.
-4. Record it before submitting the account form: append `YYYY-MM-DD | <tenant host> | you@example.com | <password>` to `linkedin_applications\workday-accounts.md` (local only, never in tracker, log, report or chat). Each Workday tenant is a separate account, so a later job at the same company signs in with this line instead of creating another. After Create Account, accept Chrome's "Save password?" bubble (click Save) so the profile stores the credential for that tenant (Walt, 2026-11-28).
+2. Sign-in page (Walt, 2026-11-28): try Google first — "Sign in with Google" / "Continue with Google" with the answer-bank email. If Google is not offered, create an account (step 3) rather than hunting for one.
+3. Otherwise create the account: Email from `answers.md`, and make up a password (16+ chars with upper, lower, digit and symbol, e.g. generated per tenant). Type it into both `password` and `verifyPassword`.
+4. Record it before submitting the account form: append `YYYY-MM-DD | <tenant host> | <answer-bank email> | <password>` to `linkedin_applications\workday-accounts.md` (local only, never in tracker, log, report or chat). Each Workday tenant is a separate account, so a later job at the same company signs in with this line instead of creating another. After Create Account, accept Chrome's "Save password?" bubble (click Save) so the profile stores the credential for that tenant (Walt, 2026-11-28).
 5. Account already exists for that email ("already in use"): look up the tenant in `workday-accounts.md` and Sign In. No line there: use "Forgot your password?", get the reset mail with the `gmail_messages_search` tool (`from:myworkday` newest), open the link in the same tab, set a new password, and record it.
 6. Email verification requested: find the newest Workday mail with `gmail_messages_search`, read it with `gmail_message_get`, and navigate the same tab to the verify link. Then sign in.
 
