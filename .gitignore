@@ -1,4 +1,4 @@
-# Personal application data - never publish
+# Local run-time data
 linkedin_applications/
 **/answers.md
 !**/answers.example.md

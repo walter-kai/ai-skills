@@ -37,14 +37,12 @@ job-apply/
 - Adding a platform means adding `profiles/<vendor>.json` (field label aliases, location default,
   yes/no rules, file-input roles) — not another script.
 
-## What is deliberately not here
+## Configuration
 
-The answer bank — name, contact details, work history, education, salary rules — stays in a local
-`answers.md` that the skills read at runtime. This repo contains only a template
-(`job-apply/linkedin-long-apply/references/answers.example.md`); the real file, the tracker, the
-per-tenant Workday credentials file, and every PDF are gitignored.
-
-These documents never carry contact details inline: wherever a value is personal they say "the answer-bank email", "the answer-bank phone" or "the answer-bank mailing address", and `answers.md` supplies it at run time. The same text is used in the private working copy, so the repo and the working copy do not drift.
+Run-time values — identity, work history, education, authorization, salary rules — live in
+`linkedin_applications/answers.md`, which the skills read on every run and call "the answer bank".
+Start from `job-apply/linkedin-long-apply/references/answers.example.md`. The tracker, the per-tenant
+Workday accounts file and the staged PDFs sit beside it in `linkedin_applications/` and are gitignored.
 
 ## Use
 

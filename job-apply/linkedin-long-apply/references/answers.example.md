@@ -1,7 +1,7 @@
 # Answer bank (template)
 
-Copy this to `linkedin_applications/answers.md` and fill in real values. The skills read that file at
-runtime; only this template belongs in git.
+Copy this to `linkedin_applications/answers.md` and fill in your values. The skills read that file at
+runtime.
 
 ## Identity
 
