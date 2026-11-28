@@ -44,7 +44,7 @@ The answer bank — name, contact details, work history, education, salary rules
 (`job-apply/linkedin-long-apply/references/answers.example.md`); the real file, the tracker, the
 per-tenant Workday credentials file, and every PDF are gitignored.
 
-Contact details in these documents are placeholders (`you@example.com`, `<your-phone>`).
+These documents never carry contact details inline: wherever a value is personal they say "the answer-bank email", "the answer-bank phone" or "the answer-bank mailing address", and `answers.md` supplies it at run time. The same text is used in the private working copy, so the repo and the working copy do not drift.
 
 ## Use
 
