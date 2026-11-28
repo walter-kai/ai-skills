@@ -1,0 +1,47 @@
+{
+  "name": "ashby",
+  "match": "jobs.ashbyhq.com",
+  "fields": {
+    "name": [
+      "Full Name"
+    ],
+    "email": [
+      "Email"
+    ],
+    "phone": [
+      "Phone"
+    ],
+    "linkedin": [
+      "LinkedIn"
+    ],
+    "website": [
+      "Website",
+      "Portfolio"
+    ]
+  },
+  "location": {
+    "enabled": true,
+    "default": "British Columbia, Canada"
+  },
+  "yesno": [
+    {
+      "key": "sponsorship",
+      "question": "require sponsorship",
+      "answer": "No"
+    }
+  ],
+  "files": {
+    "roles": {
+      "autofill": [
+        "autofill"
+      ],
+      "resume": [
+        "resume"
+      ],
+      "cover": [
+        "cover"
+      ]
+    }
+  },
+  "notes": "Single page. The first file input is Ashby's resume parser; resume/cover follow. Never submit."
+}

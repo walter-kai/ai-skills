@@ -1,0 +1,14 @@
+# Personal application data - never publish
+linkedin_applications/
+**/answers.md
+!**/answers.example.md
+workday-accounts.md
+tracker.md
+log.md
+outstanding.md
+state.md
+*.pdf
+*.docx
+media/
+node_modules/
+.DS_Store
